@@ -1,0 +1,29 @@
+# ==========================================
+# Satria Data 2026 Git Ignore Rules
+# ==========================================
+
+# Abaikan folder dataset karena ukuran gigabyte (wajib!)
+data/
+data/**
+
+# Abaikan berkas checkpoint model hasil training (.pt & .pkl)
+checkpoints/
+*.pt
+*.pkl
+
+# Abaikan cache python dan environment lokal
+__pycache__/
+*/__pycache__/*
+.venv/
+env/
+venv/
+.env
+
+# Abaikan berkas submission hasil generate agar tidak bentrok
+submission_*.csv
+*.csv
+
+# Abaikan log internal dan MLOps lokal
+.wandb/
+wandb/
+.ipynb_checkpoints/
